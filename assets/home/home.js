@@ -38,3 +38,57 @@ reducedMotion.addEventListener('change', () => {
     resetPortrait();
   }
 });
+
+const themeSwitch = document.querySelector('.theme-switch');
+const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+const themeKey = 'cheng-chi.theme';
+let preferredTheme;
+try { preferredTheme = localStorage.getItem(themeKey); } catch {}
+
+function applyTheme() {
+  const theme = ['dark', 'light'].includes(preferredTheme)
+    ? preferredTheme : (systemTheme.matches ? 'dark' : 'light');
+  document.documentElement.dataset.theme = theme;
+  themeSwitch.setAttribute('aria-checked', String(theme === 'dark'));
+}
+applyTheme();
+themeSwitch.hidden = false;
+themeSwitch.addEventListener('click', () => {
+  preferredTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  applyTheme();
+  try { localStorage.setItem(themeKey, preferredTheme); } catch {}
+});
+systemTheme.addEventListener('change', applyTheme);
+window.addEventListener('storage', event => {
+  if (event.key === themeKey || event.key === null) {
+    preferredTheme = event.newValue;
+    applyTheme();
+  }
+});
+
+const filters = document.querySelector('.topic-filters');
+const topicButtons = filters.querySelectorAll('button[data-topic]');
+const paperGroups = document.querySelectorAll('#published > .pub-group');
+
+function showTopic(topic) {
+  for (const group of paperGroups) {
+    group.hidden = topic !== 'all' && topic !== group.getAttribute('aria-labelledby');
+  }
+  for (const button of topicButtons) {
+    button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
+  }
+}
+
+for (const button of topicButtons) {
+  button.addEventListener('click', () => showTopic(button.dataset.topic));
+}
+filters.hidden = false;
+
+window.addEventListener('hashchange', () => {
+  const target = document.getElementById(location.hash.slice(1));
+  const group = target?.closest('.pub-group');
+  if (group?.hidden) {
+    showTopic(group.getAttribute('aria-labelledby'));
+    target.scrollIntoView();
+  }
+});
