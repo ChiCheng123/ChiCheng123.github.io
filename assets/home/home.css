@@ -191,9 +191,8 @@ sup { font-size: .74em; line-height: 0; }
 }
 .topic-filters button:is(:hover, :focus-visible) { border-color: var(--accent); color: var(--accent); }
 .topic-filters button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--on-accent); }
-.pub-group:not([hidden]) ~ .pub-group:not([hidden]) { margin-top: 34px; }
-.pub-group > h3 { margin: 0; padding: 0 0 10px; display: flex; align-items: center; gap: 15px; color: var(--ink); font: 500 clamp(23px,2.3vw,31px)/1.25 var(--serif); letter-spacing: -.035em; }
-.pub-group > h3::after { content: ""; flex: 1; min-width: 20px; height: 1px; background: var(--hero-rule); }
+#published > h3 { margin: 0; padding: 0 0 10px; display: flex; align-items: center; gap: 15px; color: var(--ink); font: 500 clamp(23px,2.3vw,31px)/1.25 var(--serif); letter-spacing: -.035em; }
+#published > h3::after { content: ""; flex: 1; min-width: 20px; height: 1px; background: var(--hero-rule); }
 @media (max-width:680px) {
   .theme-switch { grid-column: 2; grid-row: 1; }
   .brand-photo { width: 32px; height: 32px; }

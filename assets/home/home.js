@@ -68,11 +68,20 @@ window.addEventListener('storage', event => {
 
 const filters = document.querySelector('.topic-filters');
 const topicButtons = filters.querySelectorAll('button[data-topic]');
-const paperGroups = document.querySelectorAll('#published > .pub-group');
+
+const published = document.getElementById('published');
+const headings = published.querySelectorAll('h3[id]');
+const papers = [...published.querySelectorAll('article.paper')];
+
+papers.sort((a, b) => b.dataset.published.localeCompare(a.dataset.published));
+published.append(...papers);
 
 function showTopic(topic) {
-  for (const group of paperGroups) {
-    group.hidden = topic !== 'all' && topic !== group.getAttribute('aria-labelledby');
+  for (const paper of papers) {
+    paper.hidden = topic !== 'all' && paper.dataset.topic !== topic;
+  }
+  for (const heading of headings) {
+    heading.hidden = heading.id !== topic;
   }
   for (const button of topicButtons) {
     button.setAttribute('aria-pressed', String(button.dataset.topic === topic));
@@ -84,11 +93,12 @@ for (const button of topicButtons) {
 }
 filters.hidden = false;
 
-window.addEventListener('hashchange', () => {
+function revealPublicationAnchor() {
   const target = document.getElementById(location.hash.slice(1));
-  const group = target?.closest('.pub-group');
-  if (group?.hidden) {
-    showTopic(group.getAttribute('aria-labelledby'));
+  if (target?.hidden && published.contains(target)) {
+    showTopic(target.dataset.topic || target.id);
     target.scrollIntoView();
   }
-});
+}
+revealPublicationAnchor();
+window.addEventListener('hashchange', revealPublicationAnchor);

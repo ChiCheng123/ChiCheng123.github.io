@@ -15,8 +15,8 @@
         ? theme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
     })();
   </script>
-  <link rel="stylesheet" href="assets/home/home.css?v=7">
-  <script src="assets/home/home.js?v=7" defer></script>
+  <link rel="stylesheet" href="assets/home/home.css?v=8">
+  <script src="assets/home/home.js?v=8" defer></script>
 </head>
 <body id="home">
 <a class="skip" href="#about">Skip to content</a>
@@ -33,7 +33,7 @@
     <h1>Cheng Chi <span lang="zh-CN">迟程</span></h1>
     <div class="intro">
       <h2 id="about-title">About</h2>
-      <p class="bio" id="background">I am an Assistant Professor in the Young Talent Program at the <a href="https://info.ruc.edu.cn/">School of Information, Renmin University of China</a>. My group studies how robots reason about space, anticipate the consequences of actions and learn from physical interaction. At the <a href="https://www.baai.ac.cn/en/">Beijing Academy of Artificial Intelligence</a>, I led and co-developed both <a href="https://superrobobrain.github.io/">RoboBrain</a> and <a href="https://flagopen.github.io/RoboOS/">RoboOS</a>. Before joining BAAI, I led the perception team at <a href="https://www.idriverplus.com/en/index.html">IDRIVERPLUS</a>, where we developed and deployed perception systems for autonomous driving.</p>
+      <p class="bio" id="background">I am an Assistant Professor in the Young Talent Program at the <a href="https://info.ruc.edu.cn/">School of Information, Renmin University of China</a>. I also serve as a research mentor at <a href="https://www.bza.edu.cn/en">Zhongguancun Academy</a>. My group studies how robots reason about space, anticipate the consequences of actions and learn from physical interaction. At the <a href="https://www.baai.ac.cn/en/">Beijing Academy of Artificial Intelligence</a>, I led and served as a main contributor for both <a href="https://superrobobrain.github.io/">RoboBrain</a> and <a href="https://flagopen.github.io/RoboOS/">RoboOS</a>. Before joining BAAI, I led the perception team at <a href="https://www.idriverplus.com/en/index.html">IDRIVERPLUS</a>, where we developed and deployed perception systems for autonomous driving.</p>
       <p class="bio" id="education">I have published over 50 papers. Our work on <a href="https://arxiv.org/abs/1912.02424">Adaptive Training Sample Selection (ATSS)</a> was nominated for the Best Paper Award at CVPR 2020. I serve as an Area Chair for NeurIPS and ICLR. I received my Ph.D. from the <a href="https://english.ucas.ac.cn/">University of Chinese Academy of Sciences</a> in 2020. At the <a href="http://english.aircas.ac.cn/">Aerospace Information Research Institute</a>, I was advised by <a href="https://people.ucas.ac.cn/~zouxudong">Xudong Zou</a>, <a href="http://www.cbsr.ia.ac.cn/users/zlei/">Zhen Lei</a> and <a href="https://en.westlake.edu.cn/faculty/stan-zq-li.html">Stan Z. Li</a>. My dissertation received the Excellent Doctoral Dissertation Award from the China Education Society of Electronics.</p>
       <div class="contacts"><a class="email" href="mailto:chengchi@ruc.edu.cn">chengchi@ruc.edu.cn <span aria-hidden="true">↗</span></a><a href="https://scholar.google.com/citations?user=wWGpskcAAAAJ&amp;hl=en">Google Scholar</a><a lang="zh-CN" href="https://www.xiaohongshu.com/user/profile/5bd3fb2b3b7be40001c60be2?xsec_token=AB1bm93v8FIPl3N2MG0dWp_sSiAfF4NbRaAAshJ9cXSBk%3D&amp;xsec_source=pc_search">小红书</a></div>
     </div>
@@ -110,127 +110,124 @@
     <button type="button" data-topic="pub-agents" aria-controls="published" aria-pressed="false">Agents &amp; evaluation</button>
   </div>
   <div id="published">
-<section class="pub-group" aria-labelledby="pub-perception"><h3 id="pub-perception">Embodied perception &amp; reasoning</h3>
-<article class="paper">
-  <img loading="lazy" src="assets/home/eccv26_robotracer.webp" alt="">
-  <div><p class="venue">European Conference on Computer Vision <strong>(ECCV)</strong>, 2026</p><h4>Towards Spatial Trace with Reasoning in Vision-Language Models for Robotics</h4>
-  <p class="authors">Enshen Zhou, Yibo Li, Jingkun An, Jiayuan Zhang, Shanyu Rong, Mengzhen Liu, Yi Han, Yuheng Ji, Huajie Tan, Jiawei He, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Lu Sheng<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2512.13660">Paper</a> <a href="https://zhoues.github.io/RoboTracer">Project</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/cvprw2026_dualmindvlm.webp" alt="">
-  <div><p class="venue">2nd Workshop on Test-time Scaling for Computer Vision (ViSCALE) at CVPR, 2026</p><h4>Learning to Think Fast and Slow for Visual Language Models</h4>
-  <p class="authors">Chenyu Lin, <strong>Cheng Chi<sup>†</sup></strong>, Jinlin Wu, Sharon Li, Kaiyang Zhou<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2511.16670">Paper</a> <a href="https://github.com/maifoundations/DualMindVLM">Project</a></div></div>
-</article>
-<article class="paper">
-  <a class="paper-figure" href="https://arxiv.org/html/2601.14352v1/teasor.png"><img loading="lazy" src="assets/home/robobrain25-overview.webp" alt="RoboBrain 2.5 spatial reasoning and temporal value estimation, Figure 1"></a>
-  <div><p class="venue">Technical report, January 2026</p><h4>RoboBrain 2.5: Depth in Sight, Time in Mind</h4>
-  <p class="authors">Huajie Tan, Enshen Zhou, Zhiyu Li, Yijie Xu, Yuheng Ji, Xiansheng Chen, <strong>Cheng Chi</strong>, Pengwei Wang, Huizhu Jia, Yulong Ao, Mingyu Cao, Sixiang Chen, Zhe Li, Mengzhen Liu, Zixiao Wang, Shanyu Rong, Yaoxu Lyu, Zhongxia Zhao, Peterson Co, Yibo Li, Yi Han, Shaoxuan Xie, Guocai Yao, Songjing Wang, Leiduo Zhang, Xi Yang, Yance Jiao, Donghai Shi, Kunchang Xie, Shaokai Nie, Chunlei Men, Yonghua Lin, Zhongyuan Wang, Tiejun Huang, Shanghang Zhang</p><div class="resources"><a href="https://arxiv.org/abs/2601.14352">Paper</a> <a href="https://superrobobrain.github.io/">Project</a> <a href="https://github.com/FlagOpen/RoboBrain2.5">Code</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/icra26_tiger.webp" alt="">
-  <div><p class="venue">International Conference on Robotics and Automation <strong>(ICRA)</strong>, 2026</p><h4>TIGeR: Tool-Integrated Geometric Reasoning in Vision-Language Models for Robotics</h4>
-  <p class="authors">Yi Han<sup>*</sup>, Enshen Zhou<sup>*</sup>, Shanyu Rong, Jingkun An, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Lu Sheng<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2510.07181">Paper</a> <a href="https://hany01rye.github.io/TIGeR/">Project</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/neurips25_roborefer.webp" alt="">
-  <div><p class="venue">Thirty-Ninth Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025</p><h4>RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics</h4>
-  <p class="authors">Enshen Zhou<sup>*</sup>, Jingkun An<sup>*</sup>, <strong>Cheng Chi<sup>*</sup><sup>†</sup><sup>‡</sup></strong>, Yi Han, Shanyu Rong, Chi Zhang, Pengwei Wang, Zhongyuan Wang, Tiejun Huang, Lu Sheng<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2506.04308">Paper</a> <a href="https://zhoues.github.io/RoboRefer/">Project</a> <a href="https://github.com/Zhoues/RoboRefer">Code</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/robobrain.webp" alt="">
-  <div><p class="venue">Technical report, July 2025</p><h4>RoboBrain 2.0 Technical Report</h4>
-  <p class="authors">BAAI RoboBrain Team (I serve as project leader)</p><div class="resources"><a href="https://arxiv.org/abs/2507.02029">Paper</a> <a href="https://superrobobrain.github.io/">Project</a></div></div>
-</article>
-<article class="paper" id="pub-vision">
-  <img loading="lazy" src="assets/home/relationnet-plus-plus.webp" alt="">
-  <div><p class="venue">Thirty-fourth Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, <strong>Spotlight</strong>, 2020</p><h4>RelationNet++: Bridging Visual Representations for Object Detection via Transformer Decoder</h4>
-  <p class="authors"><strong>Cheng Chi</strong>, Fangyun Wei, Han Hu</p><div class="resources"><a href="https://arxiv.org/abs/2010.15831">Paper</a> <a href="https://github.com/microsoft/RelationNet2">Code</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/refineface.webp" alt="">
-  <div><p class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence <strong>(TPAMI)</strong></p><h4>RefineFace: Refinement Neural Network for High Performance Face Detection</h4>
-  <p class="authors">Shifeng Zhang<sup>*</sup>, <strong>Cheng Chi<sup>*</sup></strong>, Zhen Lei, Stan Z Li</p><div class="resources"><a href="https://arxiv.org/abs/1909.04376">Paper</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/atss.webp" alt="">
-  <div><p class="venue">IEEE Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, <strong>Oral</strong>, <strong>Best Paper Nomination</strong>, 2020</p><h4>Bridging the Gap Between Anchor-based and Anchor-free Detection via Adaptive Training Sample Selection</h4>
-  <p class="authors">Shifeng Zhang, <strong>Cheng Chi</strong>, Yongqiang Yao, Zhen Lei, Stan Z. Li</p><div class="resources"><a href="https://arxiv.org/abs/1912.02424">Paper</a> <a href="https://github.com/sfzhang15/ATSS">Code</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/aaai2020_jointdet.webp" alt="">
-  <div><p class="venue">Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, 2020</p><h4>Relational Learning for Joint Head and Human Detection</h4>
-  <p class="authors"><strong>Cheng Chi</strong>, Shifeng Zhang, Junliang Xing, Zhen Lei, Stan Z. Li, Xudong Zou</p><div class="resources"><a href="papers/aaai20_JointDet.pdf">Paper</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/aaai2020_pedhunter.webp" alt="">
-  <div><p class="venue">Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, 2020</p><h4>PedHunter: Occlusion Robust Pedestrian Detector in Crowded Scenes</h4>
-  <p class="authors"><strong>Cheng Chi</strong>, Shifeng Zhang, Junliang Xing, Zhen Lei, Stan Z. Li, Xudong Zou</p><div class="resources"><a href="papers/aaai20_PedHunter.pdf">Paper</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/aaai2019_srn.webp" alt="">
-  <div><p class="venue">Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, <strong>Oral</strong>, 2019</p><h4>Selective Refinement Network for High Performance Face Detection</h4>
-  <p class="authors"><strong>Cheng Chi</strong>, Shifeng Zhang, Junliang Xing, Zhen Lei, Stan Z. Li, Xudong Zou</p><div class="resources"><a href="papers/aaai19_SRN.pdf">Paper</a> <a href="https://github.com/ChiCheng123/SRN">Code</a></div></div>
-</article>
-</section>
-<section class="pub-group" aria-labelledby="pub-action"><h3 id="pub-action">World models &amp; action learning</h3>
-<article class="paper">
+<h3 hidden id="pub-perception">Embodied perception &amp; reasoning</h3>
+<h3 hidden id="pub-action">World models &amp; action learning</h3>
+<h3 hidden id="pub-agents">Embodied agents, systems &amp; evaluation</h3>
+<article class="paper" data-topic="pub-action" data-published="2027-02">
   <a class="paper-figure" href="https://arxiv.org/abs/2608.04657"><img loading="lazy" src="assets/home/mobilewam-architecture.webp" alt="MobileWAM architecture, showing its world and action experts and Chain-of-Foresight supervision"></a>
   <div><p class="venue">AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027</p><h4>MobileWAM: Bridging World Action Models to Mobile Manipulation with Chain-of-Foresight</h4>
   <p class="authors">Zehua Fan<sup>*</sup>, Junjie He<sup>*</sup>, Wenxuan Song<sup>*</sup>, Xi Wang, Wenqi Lyu, Linge Zhao, Fuhao Li, Zihan You, Yifei Yang, Kaiming Xu, Qi Jiang, Yue Jiang, Haoang Li, <strong>Cheng Chi<sup>†</sup></strong>, Feng Gao, Bailin Li<sup>†</sup>, Yan Wang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2608.04657">Paper</a></div></div>
 </article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/eccv26_robomirror.webp" alt="">
-  <div><p class="venue">European Conference on Computer Vision <strong>(ECCV)</strong>, 2026</p><h4>RoboMirror: Understand Before You Imitate for Video to Humanoid Locomotion</h4>
-  <p class="authors">Zhe Li, Boan Zhu, Yangyang Wei, Shuanghao Bai, Yuheng Ji, Tao Huang, Pengwei Wang, Zhongyuan Wang, Gary Chan, Chang Xu, <strong>Cheng Chi<sup>†</sup></strong>, Jianfei Yang<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4361.pdf">Paper</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/icml26_laravla.webp" alt="">
-  <div><p class="venue">International Conference on Machine Learning <strong>(ICML)</strong>, 2026</p><h4>Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models</h4>
-  <p class="authors">Shuanghao Bai<sup>*</sup>, Jing Lyu<sup>*</sup>, Wanqi Zhou, Zhe Li, Dakai Wang, Lei Xing, Xiaoguang Zhao, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Badong Chen<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2602.01166">Paper</a> <a href="https://loveju1y.github.io/Latent-Reasoning-VLA/">Project</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/cvpr2026_roboperform.webp" alt="">
-  <div><p class="venue">IEEE Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2026</p><h4>Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control</h4>
-  <p class="authors">Zhe Li<sup>*</sup>, <strong>Cheng Chi<sup>†</sup></strong>, Yangyang Wei<sup>*</sup>, Boan Zhu, Tao Huang, Zhenguo Sun, Yibo Peng, Pengwei Wang, Zhongyuan Wang, Fangzhou Liu, Chang Xu<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2512.23650">Paper</a> <a href="https://gentlefress.github.io/RoboPerform-proj/">Project</a></div></div>
-</article>
-<article class="paper">
-  <img loading="lazy" src="assets/home/iclr26_roboghost.webp" alt="">
-  <div><p class="venue">International Conference on Learning Representations <strong>(ICLR)</strong>, 2026</p><h4>From Language To Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance</h4>
-  <p class="authors">Zhe Li<sup>*</sup><sup>‡</sup>, Yangyang Wei<sup>*</sup>, Boan Zhu<sup>*</sup>, Yibo Peng, Tao Huang, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Chang Xu<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2510.14952">Paper</a> <a href="https://gentlefress.github.io/roboghost-proj/">Project</a></div></div>
-</article>
-</section>
-<section class="pub-group" aria-labelledby="pub-agents"><h3 id="pub-agents">Embodied agents, systems &amp; evaluation</h3>
-<article class="paper" id="preprints">
+<article class="paper" data-topic="pub-agents" data-published="2026-11-19" id="preprints">
   <img loading="lazy" src="assets/home/mind2act-world.webp" alt="">
   <div><p class="venue">Technical report, November 2026</p><h4>Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation</h4>
   <p class="authors">Yuzhi Huang<sup>*‡</sup>, Jie Wu<sup>*‡</sup>, Fanding Huang<sup>*</sup>, Junchao Lin<sup>*</sup>, Weichen Zhang<sup>*</sup>, Ziyi Xiong<sup>*</sup>, Yang Li<sup>*</sup>, Zhengwei Xie<sup>*</sup>, Zhimin Wang<sup>*</sup>, Zhen Liu<sup>*</sup>, Jiazhen Huang<sup>*</sup>, Yuzheng Zhang, Yuche Liu, Hongyi Yang, Chen Tang, Shixiang Tang, Hakan Aktas, Adam Wu, Duo Wu, Kangye Ji, Shuzhao Xie, Huanan Liu, Weijue Bu, Chenxin Li, Xinyuan Wang, Tianyi Bai, Yinan Mao, Jiawei Wang, Minglei Li, Heng Yu, Ehsan Adeli, Minchen Li, Yong-Lu Li, Cengiz Öztireli, Huazhe Xu, Chao Yu, Jing Zhang, Shanghang Zhang, Weitao Zhou, Wenwu Zhu, <strong>Cheng Chi<sup>†</sup></strong>, Jingyan Jiang<sup>†</sup>, Zhi Wang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2611.26444">Paper</a> <a href="https://mind2act-world.com/">Project</a> <a href="https://github.com/Mind2Act-Benchmark/Mind2Act_World">Code</a></div></div>
 </article>
-<article class="paper">
+<article class="paper" data-topic="pub-agents" data-published="2026-11-09">
   <img loading="lazy" src="assets/home/corl26_pigeon.webp" alt="">
   <div><p class="venue">Conference on Robot Learning <strong>(CoRL)</strong>, 2026</p><h4>PIGEON: VLM-Driven Object Navigation via Points of Interest Selection</h4>
   <p class="authors">Cheng Peng<sup>*</sup>, Zhenzhe Zhang<sup>*</sup>, Xiaobao Wei, Yanhao Zhang, Heng Wang, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Shanghang Zhang<sup>†</sup>, Jing Liu</p><div class="resources"><a href="https://arxiv.org/abs/2511.13207">Paper</a> <a href="https://github.com/pechpo/pigeon">Code</a></div></div>
 </article>
-<article class="paper">
+<article class="paper" data-topic="pub-agents" data-published="2026-09-14">
   <img loading="lazy" src="assets/home/tro26_wprd.webp" alt="">
   <div><p class="venue">IEEE Transactions on Robotics <strong>(T-RO)</strong></p><h4>From Ill-Posed to Well-Posed: A Decomposition Framework for Reliable Robot Learning with Foundation Models</h4>
   <p class="authors">Yuheng Ji<sup>*</sup>, <strong>Cheng Chi<sup>*</sup></strong>, Huajie Tan, Yuting Zhao, Huaihai Lyu, Enshen Zhou, Pengwei Wang, Zhongyuan Wang, Xiaolong Zheng, Shanghang Zhang</p><div class="resources"></div></div>
 </article>
-<article class="paper">
+<article class="paper" data-topic="pub-perception" data-published="2026-09">
+  <img loading="lazy" src="assets/home/eccv26_robotracer.webp" alt="">
+  <div><p class="venue">European Conference on Computer Vision <strong>(ECCV)</strong>, 2026</p><h4>Towards Spatial Trace with Reasoning in Vision-Language Models for Robotics</h4>
+  <p class="authors">Enshen Zhou, Yibo Li, Jingkun An, Jiayuan Zhang, Shanyu Rong, Mengzhen Liu, Yi Han, Yuheng Ji, Huajie Tan, Jiawei He, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Lu Sheng<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2512.13660">Paper</a> <a href="https://zhoues.github.io/RoboTracer">Project</a></div></div>
+</article>
+<article class="paper" data-topic="pub-action" data-published="2026-09">
+  <img loading="lazy" src="assets/home/eccv26_robomirror.webp" alt="">
+  <div><p class="venue">European Conference on Computer Vision <strong>(ECCV)</strong>, 2026</p><h4>RoboMirror: Understand Before You Imitate for Video to Humanoid Locomotion</h4>
+  <p class="authors">Zhe Li, Boan Zhu, Yangyang Wei, Shuanghao Bai, Yuheng Ji, Tao Huang, Pengwei Wang, Zhongyuan Wang, Gary Chan, Chang Xu, <strong>Cheng Chi<sup>†</sup></strong>, Jianfei Yang<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4361.pdf">Paper</a></div></div>
+</article>
+<article class="paper" data-topic="pub-agents" data-published="2026-09">
   <img loading="lazy" src="assets/home/eccv26_robobench.webp" alt="">
   <div><p class="venue">European Conference on Computer Vision <strong>(ECCV)</strong>, 2026</p><h4>Robobench: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models as Embodied Brain</h4>
   <p class="authors">Yulin Luo<sup>*</sup>, Chun-Kai Fan<sup>*</sup>, Menghang Dong<sup>*</sup>, Jiayu Shi<sup>*</sup>, Mengdi Zhao<sup>*</sup>, Bo-Wen Zhang<sup>*</sup>, <strong>Cheng Chi<sup>*</sup><sup>‡</sup></strong>, Jiaming Liu, Gaole Dai, Rongyu Zhang, Ruichuan An, Kun Wu, Zhengping Che, Shaoxuan Xie, Guocai Yao, Zhongxia Zhao, Pengwei Wang, Guang Liu, Zhongyuan Wang, Tiejun Huang, Shanghang Zhang</p><div class="resources"><a href="https://arxiv.org/abs/2510.17801">Paper</a> <a href="https://robo-bench.github.io/">Project</a> <a href="https://github.com/yulin-luo/RoboBench">Code</a></div></div>
 </article>
-<article class="paper">
+<article class="paper" data-topic="pub-action" data-published="2026-07">
+  <img loading="lazy" src="assets/home/icml26_laravla.webp" alt="">
+  <div><p class="venue">International Conference on Machine Learning <strong>(ICML)</strong>, 2026</p><h4>Latent Reasoning VLA: Latent Thinking and Prediction for Vision-Language-Action Models</h4>
+  <p class="authors">Shuanghao Bai<sup>*</sup>, Jing Lyu<sup>*</sup>, Wanqi Zhou, Zhe Li, Dakai Wang, Lei Xing, Xiaoguang Zhao, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Badong Chen<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2602.01166">Paper</a> <a href="https://loveju1y.github.io/Latent-Reasoning-VLA/">Project</a></div></div>
+</article>
+<article class="paper" data-topic="pub-action" data-published="2026-06-05">
+  <img loading="lazy" src="assets/home/cvpr2026_roboperform.webp" alt="">
+  <div><p class="venue">IEEE Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2026</p><h4>Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control</h4>
+  <p class="authors">Zhe Li<sup>*</sup>, <strong>Cheng Chi<sup>†</sup></strong>, Yangyang Wei<sup>*</sup>, Boan Zhu, Tao Huang, Zhenguo Sun, Yibo Peng, Pengwei Wang, Zhongyuan Wang, Fangzhou Liu, Chang Xu<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2512.23650">Paper</a> <a href="https://gentlefress.github.io/RoboPerform-proj/">Project</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2026-06-03">
+  <img loading="lazy" src="assets/home/cvprw2026_dualmindvlm.webp" alt="">
+  <div><p class="venue">2nd Workshop on Test-time Scaling for Computer Vision (ViSCALE) at CVPR, 2026</p><h4>Learning to Think Fast and Slow for Visual Language Models</h4>
+  <p class="authors">Chenyu Lin, <strong>Cheng Chi<sup>†</sup></strong>, Jinlin Wu, Sharon Li, Kaiyang Zhou<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2511.16670">Paper</a> <a href="https://github.com/maifoundations/DualMindVLM">Project</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2026-06-01">
+  <img loading="lazy" src="assets/home/icra26_tiger.webp" alt="">
+  <div><p class="venue">International Conference on Robotics and Automation <strong>(ICRA)</strong>, 2026</p><h4>TIGeR: Tool-Integrated Geometric Reasoning in Vision-Language Models for Robotics</h4>
+  <p class="authors">Yi Han<sup>*</sup>, Enshen Zhou<sup>*</sup>, Shanyu Rong, Jingkun An, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Lu Sheng<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2510.07181">Paper</a> <a href="https://hany01rye.github.io/TIGeR/">Project</a></div></div>
+</article>
+<article class="paper" data-topic="pub-action" data-published="2026-04">
+  <img loading="lazy" src="assets/home/iclr26_roboghost.webp" alt="">
+  <div><p class="venue">International Conference on Learning Representations <strong>(ICLR)</strong>, 2026</p><h4>From Language To Locomotion: Retargeting-free Humanoid Control via Motion Latent Guidance</h4>
+  <p class="authors">Zhe Li<sup>*</sup><sup>‡</sup>, Yangyang Wei<sup>*</sup>, Boan Zhu<sup>*</sup>, Yibo Peng, Tao Huang, Pengwei Wang, Zhongyuan Wang, <strong>Cheng Chi<sup>†</sup></strong>, Chang Xu<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2510.14952">Paper</a> <a href="https://gentlefress.github.io/roboghost-proj/">Project</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2026-01">
+  <a class="paper-figure" href="https://arxiv.org/html/2601.14352v1/teasor.png"><img loading="lazy" src="assets/home/robobrain25-overview.webp" alt="RoboBrain 2.5 spatial reasoning and temporal value estimation, Figure 1"></a>
+  <div><p class="venue">Technical report, January 2026</p><h4>RoboBrain 2.5: Depth in Sight, Time in Mind</h4>
+  <p class="authors">Huajie Tan, Enshen Zhou, Zhiyu Li, Yijie Xu, Yuheng Ji, Xiansheng Chen, <strong>Cheng Chi</strong>, Pengwei Wang, Huizhu Jia, Yulong Ao, Mingyu Cao, Sixiang Chen, Zhe Li, Mengzhen Liu, Zixiao Wang, Shanyu Rong, Yaoxu Lyu, Zhongxia Zhao, Peterson Co, Yibo Li, Yi Han, Shaoxuan Xie, Guocai Yao, Songjing Wang, Leiduo Zhang, Xi Yang, Yance Jiao, Donghai Shi, Kunchang Xie, Shaokai Nie, Chunlei Men, Yonghua Lin, Zhongyuan Wang, Tiejun Huang, Shanghang Zhang</p><div class="resources"><a href="https://arxiv.org/abs/2601.14352">Paper</a> <a href="https://superrobobrain.github.io/">Project</a> <a href="https://github.com/FlagOpen/RoboBrain2.5">Code</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2025-12">
+  <img loading="lazy" src="assets/home/neurips25_roborefer.webp" alt="">
+  <div><p class="venue">Thirty-Ninth Annual Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2025</p><h4>RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics</h4>
+  <p class="authors">Enshen Zhou<sup>*</sup>, Jingkun An<sup>*</sup>, <strong>Cheng Chi<sup>*</sup><sup>†</sup><sup>‡</sup></strong>, Yi Han, Shanyu Rong, Chi Zhang, Pengwei Wang, Zhongyuan Wang, Tiejun Huang, Lu Sheng<sup>†</sup>, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2506.04308">Paper</a> <a href="https://zhoues.github.io/RoboRefer/">Project</a> <a href="https://github.com/Zhoues/RoboRefer">Code</a></div></div>
+</article>
+<article class="paper" data-topic="pub-agents" data-published="2025-10">
   <a class="paper-figure" href="https://arxiv.org/html/2510.26536v1/teasor.png"><img loading="lazy" src="https://arxiv.org/html/2510.26536v1/teasor.png" alt="RoboOS-NeXT shared memory for multi-robot collaboration, Figure 1"></a>
   <div><p class="venue">arXiv preprint, October 2025</p><h4>RoboOS-NeXT: A Unified Memory-based Framework for Lifelong, Scalable, and Robust Multi-Robot Collaboration</h4>
   <p class="authors">Huajie Tan<sup>*</sup>, <strong>Cheng Chi<sup>*</sup></strong>, Xiansheng Chen<sup>*</sup>, Yuheng Ji<sup>*</sup>, Zhongxia Zhao, Xiaoshuai Hao, Yaoxu Lyu, Mingyu Cao, Junkai Zhao, Huaihai Lyu, Enshen Zhou, Ning Chen, Yankai Fu, Cheng Peng, Wei Guo, Dong Liang, Zhuo Chen, Mengsi Lyu, Chenrui He, Yulong Ao, Yonghua Lin, Pengwei Wang<sup>‡</sup>, Zhongyuan Wang, Shanghang Zhang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2510.26536">Paper</a> <a href="https://flagopen.github.io/RoboOS/">Project</a></div></div>
 </article>
-<article class="paper">
+<article class="paper" data-topic="pub-perception" data-published="2025-07">
+  <img loading="lazy" src="assets/home/robobrain.webp" alt="">
+  <div><p class="venue">Technical report, July 2025</p><h4>RoboBrain 2.0 Technical Report</h4>
+  <p class="authors">BAAI RoboBrain Team (I serve as project leader)</p><div class="resources"><a href="https://arxiv.org/abs/2507.02029">Paper</a> <a href="https://superrobobrain.github.io/">Project</a></div></div>
+</article>
+<article class="paper" data-topic="pub-agents" data-published="2025-06">
   <img loading="lazy" src="assets/home/cvpr25_cam.webp" alt="">
   <div><p class="venue">IEEE Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, 2025</p><h4>Code-as-Monitor: Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection</h4>
   <p class="authors">Enshen Zhou<sup>*</sup>, Qi Su<sup>*</sup>, <strong>Cheng Chi<sup>*</sup><sup>†</sup></strong>, Zhizheng Zhang, Zhongyuan Wang, Tiejun Huang, Lu Sheng<sup>†</sup>, He Wang<sup>†</sup></p><div class="resources"><a href="https://arxiv.org/abs/2412.04455">Paper</a> <a href="https://zhoues.github.io/Code-as-Monitor/">Project</a></div></div>
 </article>
-</section>
+<article class="paper" data-topic="pub-perception" data-published="2020-12" id="pub-vision">
+  <img loading="lazy" src="assets/home/relationnet-plus-plus.webp" alt="">
+  <div><p class="venue">Thirty-fourth Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong>, <strong>Spotlight</strong>, 2020</p><h4>RelationNet++: Bridging Visual Representations for Object Detection via Transformer Decoder</h4>
+  <p class="authors"><strong>Cheng Chi</strong>, Fangyun Wei, Han Hu</p><div class="resources"><a href="https://arxiv.org/abs/2010.15831">Paper</a> <a href="https://github.com/microsoft/RelationNet2">Code</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2020-06">
+  <img loading="lazy" src="assets/home/atss.webp" alt="">
+  <div><p class="venue">IEEE Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong>, <strong>Oral</strong>, <strong>Best Paper Nomination</strong>, 2020</p><h4>Bridging the Gap Between Anchor-based and Anchor-free Detection via Adaptive Training Sample Selection</h4>
+  <p class="authors">Shifeng Zhang, <strong>Cheng Chi</strong>, Yongqiang Yao, Zhen Lei, Stan Z. Li</p><div class="resources"><a href="https://arxiv.org/abs/1912.02424">Paper</a> <a href="https://github.com/sfzhang15/ATSS">Code</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2020-05-25">
+  <img loading="lazy" src="assets/home/refineface.webp" alt="">
+  <div><p class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence <strong>(TPAMI)</strong></p><h4>RefineFace: Refinement Neural Network for High Performance Face Detection</h4>
+  <p class="authors">Shifeng Zhang<sup>*</sup>, <strong>Cheng Chi<sup>*</sup></strong>, Zhen Lei, Stan Z Li</p><div class="resources"><a href="https://arxiv.org/abs/1909.04376">Paper</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2020-02">
+  <img loading="lazy" src="assets/home/aaai2020_jointdet.webp" alt="">
+  <div><p class="venue">Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, 2020</p><h4>Relational Learning for Joint Head and Human Detection</h4>
+  <p class="authors"><strong>Cheng Chi</strong>, Shifeng Zhang, Junliang Xing, Zhen Lei, Stan Z. Li, Xudong Zou</p><div class="resources"><a href="papers/aaai20_JointDet.pdf">Paper</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2020-02">
+  <img loading="lazy" src="assets/home/aaai2020_pedhunter.webp" alt="">
+  <div><p class="venue">Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, 2020</p><h4>PedHunter: Occlusion Robust Pedestrian Detector in Crowded Scenes</h4>
+  <p class="authors"><strong>Cheng Chi</strong>, Shifeng Zhang, Junliang Xing, Zhen Lei, Stan Z. Li, Xudong Zou</p><div class="resources"><a href="papers/aaai20_PedHunter.pdf">Paper</a></div></div>
+</article>
+<article class="paper" data-topic="pub-perception" data-published="2019-01">
+  <img loading="lazy" src="assets/home/aaai2019_srn.webp" alt="">
+  <div><p class="venue">Association for the Advancement of Artificial Intelligence <strong>(AAAI)</strong>, <strong>Oral</strong>, 2019</p><h4>Selective Refinement Network for High Performance Face Detection</h4>
+  <p class="authors"><strong>Cheng Chi</strong>, Shifeng Zhang, Junliang Xing, Zhen Lei, Stan Z. Li, Xudong Zou</p><div class="resources"><a href="papers/aaai19_SRN.pdf">Paper</a> <a href="https://github.com/ChiCheng123/SRN">Code</a></div></div>
+</article>
   </div>
 </section>
 
